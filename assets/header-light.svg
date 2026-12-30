@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Dev Pathak</title><desc id="d">Software developer. Java backends, full-stack apps and AI features.</desc>
+<style>
+.dot{animation:run 5s ease-in-out 1.2s infinite}
+@keyframes run{0%,8%{transform:translateY(0)}46%,54%{transform:translateY(168px)}92%,100%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+</style>
+<rect width="1000" height="300" rx="14" fill="#f4f8f5"/>
+<text x="48" y="138" font-size="76" font-weight="700" letter-spacing="-2" fill="#14261d">Dev Pathak</text>
+<text x="51" y="184" font-size="24" fill="#4b6156">Java backends, full-stack apps</text>
+<text x="51" y="216" font-size="24" fill="#4b6156">and AI features people actually use</text>
+<g class="l l0"><rect x="640" y="42" width="316" height="44" rx="8" fill="#ffffff" stroke="#cfddd5"/>
+<text x="672" y="70" font-size="15" font-weight="600" fill="#294237">Interface</text>
+<text x="940" y="70" font-size="13" text-anchor="end" fill="#4b6156">React, Next.js</text></g>
+<g class="l l1"><rect x="640" y="98" width="316" height="44" rx="8" fill="#ffffff" stroke="#cfddd5"/>
+<text x="672" y="126" font-size="15" font-weight="600" fill="#294237">Service</text>
+<text x="940" y="126" font-size="13" text-anchor="end" fill="#4b6156">Spring Boot, Node, FastAPI</text></g>
+<g class="l l2"><rect x="640" y="154" width="316" height="44" rx="8" fill="#ffffff" stroke="#cfddd5"/>
+<text x="672" y="182" font-size="15" font-weight="600" fill="#294237">Intelligence</text>
+<text x="940" y="182" font-size="13" text-anchor="end" fill="#4b6156">Claude, Bedrock, Gemini</text></g>
+<g class="l l3"><rect x="640" y="210" width="316" height="44" rx="8" fill="#ffffff" stroke="#cfddd5"/>
+<text x="672" y="238" font-size="15" font-weight="600" fill="#294237">Data</text>
+<text x="940" y="238" font-size="13" text-anchor="end" fill="#4b6156">Postgres, MongoDB, Redis</text></g>
+<path d="M656 64V232" stroke="#cfddd5" stroke-width="2"/>
+<circle class="dot" cx="656" cy="64" r="5.5" fill="#c8591a"/>
+</svg>
